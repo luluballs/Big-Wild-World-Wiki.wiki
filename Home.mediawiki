@@ -1,0 +1,5 @@
+“Big Wild World” is an add-on created by Luluminecraft94 that focuses on improving Minecraft:Bedrock Edition’s natural elements in the overworld, nether, and end by adding new biomes,gameplay features, blocks, and mobs. Currently, the mod is in early stages of development.
+
+Overworld
+Vanilla biomes
+Custom biomes
